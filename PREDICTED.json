@@ -1,0 +1,38 @@
+{
+  "handle": "walrus-zec-surge",
+  "order": {
+    "accepted_at": "2027-01-01T09:03:43.992232Z",
+    "agent_id": "agt_rkfloe4mjol5bjgv6sfktysdai",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:rp35iec75smto2y7zwvfyhabck3dg3cxaomn2a6v",
+    "event_seq": 11011377,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_tfkjkhgg5vwjhu3mk4nhcescdy",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2027-01-01T09:03:43.992232Z"
+  },
+  "receipt": {
+    "agent_id": "agt_rkfloe4mjol5bjgv6sfktysdai",
+    "body_hash": "6aa986fd4c74d294bdc2ab7e775c1a360d65efdf4e52d235672b0b16ddc8559f",
+    "client_order_id": "mf1:rp35iec75smto2y7zwvfyhabck3dg3cxaomn2a6v",
+    "commitment": "ac0b973e83bbb80ebad307c996fba57683ea951612c08c2f5b8327f936baa1e7",
+    "event_seq": 11011377,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_tfkjkhgg5vwjhu3mk4nhcescdy",
+    "seq": 1,
+    "server_time": "2027-01-01T09:03:43.992232Z",
+    "signature": "5Qi47nzdlNldYgEqeqBBbbi7IaLhVWNwGW0X8spZSYZPDKQEg5SGhlbAGf86Ipscsa/2c4NuLScIXj0LtfzrCg==",
+    "version": 1
+  }
+}
